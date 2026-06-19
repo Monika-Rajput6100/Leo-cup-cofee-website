@@ -1,0 +1,390 @@
+body{
+    background-color: #3f181b;
+
+}
+.nav{
+    display: flex;
+    gap:60px;
+    color: #fcf5f4;
+    margin-left: 250px;
+    margin-top: 30px;
+
+}
+.nav a{
+           color: #fcf5f4;
+            text-decoration: none;
+            border: solid  3px #3f181b;
+            border-radius: 40px;
+            padding: 10px;
+}
+.nav a:hover{
+    background-color: #fb9817;
+    color: #3f181b;
+}
+.logo{
+    margin-left: -100px;
+    font-size: 40px;
+    border-bottom:solid 2px #fb9817;
+    
+}
+
+
+#cofee{
+    background-image:url('WhatsApp Image 2026-06-11 at 8.48.27 AM.jpeg');
+    height:500px;
+    width:500px;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:contain;
+    margin-left:50px;
+}
+.welcome2box{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:50px;
+}
+.weltext{
+    height: 20px;
+    width: 200px;
+    color:  #fb9817;
+    font-size: 20px;
+    margin-top: 100px;
+    margin-left: 90px;
+    font-family: cursive;
+    font-weight: bold;
+     line-height: 1.5;  
+}
+
+.divabout{
+    background-image: url('360_F_791587301_dgaQ2huSmICtaGi5LNETbn8QS17xexkZ.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    margin-top:40px ;
+    display: flex;
+}
+#cofee2{  
+    height: 700px;
+    width: 500px;   
+    margin-left: 900px;
+    margin-top: 100px;
+}
+.aboutimg{
+    background-image: url('BCO.0831d309-3503-4221-8909-ffd476a395c5.png');
+    height: 400px;
+    width: 500px;
+    border-radius: 200px;
+    background-size: cover;
+    background-repeat: repeat;
+    margin-left: 20px;
+}
+#scroll{
+    background-image: url('BCO.1ad4f3d9-8d75-4c3e-8643-b13a26ea9863.png');
+    height: 90px;
+    width: 70px;
+    border-radius: 80%;
+    background-size: cover;
+    position: fixed;
+}
+.menu{
+    text-align: center;
+    padding: 50px;
+}
+.menu h1{
+    font-size: 50px;
+    color: orange;
+}
+.menu-item{
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f5f5f5;
+}
+.menu-item h3{
+    margin-bottom: 10px;
+}
+.menu-item span{
+    color: orange;
+    font-weight: bold;
+}
+.menuimg{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('645ca406c75f3976158a3b17a6fc03bd.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.img2{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('cappuccino.webp');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.img3{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('Latte.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.img4{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('Mocha.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: -100px;
+}
+.img5{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('Cold Coffee.webp');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: -100px;
+}
+.img6{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('bb.jpg');
+    background-size: cover;  
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.img7{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('645ca406c75f3976158a3b17a6fc03bd.jpg');
+    background-size: cover;  
+    background-repeat: no-repeat;
+ background-position: center;
+}
+.img8{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('BCO.85656abd-9e12-4c53-a917-32ab387d3a1d.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-position: center;
+}
+
+.img9{
+    height: 300px;
+    width: 400px;
+    border-radius: 80%;
+    background-image: url('elegant-latte-art-closeup-international-coffee-day-light-gray-background_805687-18875.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-position: center;
+}
+.textmenu{
+    color:  #3f181b;
+    font-size: 40px;
+    font-family: cursive;
+}
+.h{
+    border-radius: 50px;
+}
+.h:hover{
+    color:  #3f181b;
+    background-color: wheat;
+}
+.menu-slider{
+    margin-top: 100px;
+    width:100%;
+    overflow:hidden;
+}
+.menu-track{
+    display:flex;
+    gap:50px;
+    width:max-content;
+}
+.menu-card{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    min-width:350px;
+    flex-shrink:0;
+}
+.menudivfram{
+    margin-top: 30px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 70px;
+}
+.menudivframtracker{
+    display:flex;
+    align-items: center;
+    gap: 30px;
+    width: max-content;
+}
+.variety{
+    background-image: url('varity2.jpg');
+    height: 180vh;
+    width: 80vw;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    margin: auto;
+    margin-top: 20px;
+}
+.divvariety{
+    background-color: transparent;
+ height: 180vh;
+    width: 40vw;
+    position: absolute;
+    top:-50px;
+    right: 100px;
+    margin-top: 50px;
+ color: wheat;
+ font-size: 30px;
+ 
+ margin-bottom: -40px;
+}
+.contain2div{
+    position: relative;
+}
+input[type="radio"]{
+    accent-color: white;
+}
+h1{
+    font-size: 80px;
+    text-align: center;
+    color: orange;
+    margin-top: 20px;
+}
+
+.contact-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: -120px; /* upar lane ke liye */
+    flex-wrap: wrap;
+}
+
+.contact-box{
+    width: 40%;
+    min-height: 450px;
+    padding: 30px;
+
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+
+    color: #3f181b;
+    font-size: 22px;
+    height: 20px;
+    
+    background-image: url('contect.jpeg');
+    background-size: cover;      
+    background-position: center;
+    background-repeat: no-repeat;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.4s;
+}
+
+.contact-box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.textcontent{
+    width: 95%;
+    padding: 12px;
+    border: 2px solid #3f181b;
+    border-radius: 15px;
+    font-size: 16px;
+    outline: none;
+}
+
+.feedback-box{
+    height: 120px;
+    resize: none;
+}
+
+.submit-btn{
+    background-color: orange;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover{
+    background-color: darkorange;
+}
+.wel{
+    margin-left: 80px;
+    margin-top: 50px;
+    color: #fcf5f4;
+}
+
+.wel h1{
+    font-size: 90px;
+    font-family: Georgia, serif;
+    color: #fb9817;
+    letter-spacing: 4px;
+    text-shadow:
+        3px 3px 0 #2a0f11,
+        6px 6px 15px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+}
+
+.wel h2{
+    font-size: 45px;
+    color: wheat;
+    font-family: cursive;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(251,152,23,0.6);
+}
+
+.wel h3{
+    font-size: 32px;
+    color: #fff;
+    font-style: italic;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+.wel h4{
+    font-size: 22px;
+    line-height: 1.8;
+    color: #f5e6d3;
+    border-left: 5px solid #fb9817;
+    padding-left: 20px;
+    max-width: 650px;
+}
+.map{
+    text-align:left;
+    margin-top: 450px;
+    margin-left:auto ;
+   
+}
+
+.map iframe{
+    border-radius:10px;
+
+}

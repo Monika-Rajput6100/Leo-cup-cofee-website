@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leo Cup Café</title>
+  <link rel="stylesheet" href="cofeecss.css">
+  <style>
+    
+    h1{
+        font-size: 80px;
+        margin: auto;
+        justify-content: center;
+        color: wheat;
+        text-align: center;
+        margin-top: 190px;
+    }
+    h1 span{
+        display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div id="scroll"></div>
+  <div class="nav"> 
+        <div class="logo">☕ Leo Cup Café</div>
+        <div class="nav">
+                  <a href="frountpagweb.html">Leo</a>
+                  <a href="cofeehtml.html">Home</a>
+                  <a href="aboutcofe.html">About</a>
+                  <a href="menu.html">Menu</a>
+                  <a href="order.html">Order</a>
+                  <a href="contect.html">Contact us</a>  
+        </div>
+      </div>
+       <h1>Leo Cup Café</h1>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+       <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+       <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+      <script>
+        let h1=document.querySelector("h1");
+        let webname = h1.textContent;
+          let clutter ="";
+          webname.split("").forEach(function(char){
+            if(char === " ")
+          {
+            clutter+=`<span>&nbsp;</span>`;
+          }
+          else{
+            clutter+=`<span>${char}</span>`;
+          }
+          });
+            h1.innerHTML=clutter;
+            gsap.from("h1 span",{
+                y:50,
+                opacity:0,
+                duration:0.9,
+                delay:0.5,
+                stagger:0.3
+            });
+            console.log(clutter);
+    </script>
+            <script src="cofeejs.js"></script>
+</body>
+</html>
